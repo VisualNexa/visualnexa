@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="100%" height="100%" fill="#08060a"/>
+  <g fill="#fff" opacity="0.06"><rect x="40" y="40" width="720" height="420" rx="18"/></g>
+  <text x="60" y="140" fill="#fff" font-size="42" font-family="Inter,Arial">Restaurante</text>
+  <circle cx="680" cy="120" r="70" fill="#6e4cff" opacity="0.12"/>
+</svg>
